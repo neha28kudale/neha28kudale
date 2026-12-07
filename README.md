@@ -1,9 +1,9 @@
 # Hey there! 👋
 
 * I'm Neha from India 🇮🇳
-* Aspiring Software Engineer 💻
+* Software Engineer 💻
 * Computer Science Engineering Student 🎓
-* Building with code and solving problems with DSA 🧩
+* Building with code and shipping features that actually reach users. 🧩
 
 ## 🛠️ Tech Stack
 
